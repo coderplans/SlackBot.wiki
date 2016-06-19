@@ -1,0 +1,1 @@
+The package is designed to be easy to use.
